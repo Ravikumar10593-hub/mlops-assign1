@@ -1,0 +1,53 @@
+{
+  "model_name": "svm_rbf",
+  "model_version": "1.0.0",
+  "mlflow_run_id": "32c9598370d04a72b4d42bb73695f777",
+  "registered_model": "heart-disease-classifier",
+  "best_params": {
+    "C": 10.0,
+    "gamma": 0.01
+  },
+  "cv_metrics": {
+    "cv_accuracy_mean": 0.8514,
+    "cv_accuracy_std": 0.0518,
+    "cv_precision_mean": 0.8904,
+    "cv_precision_std": 0.0853,
+    "cv_recall_mean": 0.7743,
+    "cv_recall_std": 0.0513,
+    "cv_f1_mean": 0.8273,
+    "cv_f1_std": 0.0601,
+    "cv_roc_auc_mean": 0.906,
+    "cv_roc_auc_std": 0.0426
+  },
+  "test_metrics": {
+    "test_accuracy": 0.8033,
+    "test_precision": 0.8077,
+    "test_recall": 0.75,
+    "test_f1": 0.7778,
+    "test_roc_auc": 0.9091
+  },
+  "input_features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "ca",
+    "cp",
+    "restecg",
+    "slope",
+    "thal",
+    "sex",
+    "fbs",
+    "exang"
+  ],
+  "decision_threshold": 0.5,
+  "n_train": 242,
+  "n_test": 61,
+  "trained_at": "2026-12-16T05:34:08+00:00",
+  "python": "3.11.14",
+  "sklearn": "1.7.1",
+  "xgboost": "3.1.2",
+  "author": "Ravi Kumar",
+  "student_id": "2025aa05746"
+}

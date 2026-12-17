@@ -1,0 +1,46 @@
+artifact_path: file:///C:/Users/U472517/OneDrive%20-%20Lufthansa%20Group/Documents/WILP/SEM3/MLOPS/assign1/mlruns/models/m-c1cbb74e58b84060b0764e28ecd610b5/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.14
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.1
+    skops_trusted_types:
+    - heartrisk.features.ClinicalFeatureAdder
+    - numpy.dtype
+    - xgboost.core.Booster
+    - xgboost.sklearn.XGBClassifier
+is_signature_from_type_hint: false
+mlflow_version: 3.18.1
+model_id: m-c1cbb74e58b84060b0764e28ecd610b5
+model_size_bytes: 489555
+model_uuid: m-c1cbb74e58b84060b0764e28ecd610b5
+prompts: null
+run_id: d12555b30ee84fb0a02b301fdf4b7ad3
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "age", "required": true}, {"type": "double",
+    "name": "trestbps", "required": true}, {"type": "double", "name": "chol", "required":
+    true}, {"type": "double", "name": "thalach", "required": true}, {"type": "double",
+    "name": "oldpeak", "required": true}, {"type": "double", "name": "ca", "required":
+    false}, {"type": "double", "name": "cp", "required": true}, {"type": "double",
+    "name": "restecg", "required": true}, {"type": "double", "name": "slope", "required":
+    true}, {"type": "double", "name": "thal", "required": false}, {"type": "double",
+    "name": "sex", "required": true}, {"type": "double", "name": "fbs", "required":
+    true}, {"type": "double", "name": "exang", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-16 05:33:10.177885'

@@ -1,0 +1,20 @@
+# Requires an ingress controller (e.g. `minikube addons enable ingress`).
+# Add "<ingress-ip> heart-risk.local" to your hosts file to use the host name.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: heart-risk-api
+  namespace: heart-risk
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: heart-risk.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: heart-risk-api
+                port:
+                  name: http

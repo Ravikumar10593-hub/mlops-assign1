@@ -1,0 +1,11 @@
+# Minimal runtime dependencies for the serving container.
+# Versions must match training so the pickled pipeline loads identically.
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.1
+xgboost==3.1.2
+joblib==1.5.3
+fastapi==0.168.1
+uvicorn==0.57.0
+pydantic==2.14.4
+prometheus_client==0.25.0

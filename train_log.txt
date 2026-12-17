@@ -1,0 +1,62 @@
+﻿2026/12/16 10:59:46 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\U472517\AppData\Local\miniconda3\envs\assignment\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/16 11:00:22 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/16 11:00:22 INFO mlflow.store.db.utils: Updating database tables
+2026-12-16 11:00:28,615 INFO MLflow tracking URI: sqlite:///C:/Users/U472517/OneDrive - Lufthansa Group/Documents/WILP/SEM3/MLOPS/assign1/mlflow.db
+2026-12-16 11:00:28,641 INFO Tuning logistic_regression (grid search)
+System.Management.Automation.RemoteException
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]
+Downloading artifacts:  14%|#4        | 1/7 [00:00<?, ?it/s]
+Downloading artifacts:  29%|##8       | 2/7 [00:00<?, ?it/s]
+Downloading artifacts:  43%|####2     | 3/7 [00:00<?, ?it/s]
+Downloading artifacts:  57%|#####7    | 4/7 [00:00<?, ?it/s]
+Downloading artifacts:  71%|#######1  | 5/7 [00:00<00:00, 932.73it/s]
+Downloading artifacts:  86%|########5 | 6/7 [00:00<00:00, 664.67it/s]
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 564.43it/s]
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 564.43it/s]
+2026-12-16 11:01:40,474 INFO logistic_regression: CV ROC-AUC 0.9026 +/- 0.0311 | test ROC-AUC 0.9167
+2026-12-16 11:01:40,506 INFO Tuning random_forest (random search)
+System.Management.Automation.RemoteException
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]
+Downloading artifacts:  14%|#4        | 1/7 [00:00<?, ?it/s]
+Downloading artifacts:  29%|##8       | 2/7 [00:00<00:00, 1553.16it/s]
+Downloading artifacts:  43%|####2     | 3/7 [00:00<00:00, 2329.74it/s]
+Downloading artifacts:  57%|#####7    | 4/7 [00:00<00:00, 3106.32it/s]
+Downloading artifacts:  71%|#######1  | 5/7 [00:00<00:00, 1124.60it/s]
+Downloading artifacts:  86%|########5 | 6/7 [00:00<00:00, 528.43it/s] 
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 17.75it/s] 
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 17.75it/s]
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 17.75it/s]
+2026-12-16 11:02:54,777 INFO random_forest: CV ROC-AUC 0.9010 +/- 0.0282 | test ROC-AUC 0.9080
+2026-12-16 11:02:54,800 INFO Tuning xgboost (random search)
+System.Management.Automation.RemoteException
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]
+Downloading artifacts:  14%|#4        | 1/7 [00:00<?, ?it/s]
+Downloading artifacts:  29%|##8       | 2/7 [00:00<?, ?it/s]
+Downloading artifacts:  43%|####2     | 3/7 [00:00<?, ?it/s]
+Downloading artifacts:  57%|#####7    | 4/7 [00:00<00:00, 3993.62it/s]
+Downloading artifacts:  71%|#######1  | 5/7 [00:00<00:00, 999.79it/s] 
+Downloading artifacts:  86%|########5 | 6/7 [00:00<00:00, 646.75it/s]
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 673.85it/s]
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 673.85it/s]
+2026-12-16 11:03:34,256 INFO xgboost: CV ROC-AUC 0.8960 +/- 0.0326 | test ROC-AUC 0.9221
+2026-12-16 11:03:34,278 INFO Tuning svm_rbf (grid search)
+System.Management.Automation.RemoteException
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]
+Downloading artifacts:  14%|#4        | 1/7 [00:00<?, ?it/s]
+Downloading artifacts:  29%|##8       | 2/7 [00:00<?, ?it/s]
+Downloading artifacts:  43%|####2     | 3/7 [00:00<00:00, 3007.39it/s]
+Downloading artifacts:  57%|#####7    | 4/7 [00:00<00:00, 4009.85it/s]
+Downloading artifacts:  71%|#######1  | 5/7 [00:00<00:00, 1667.85it/s]
+Downloading artifacts:  86%|########5 | 6/7 [00:00<00:00, 999.95it/s] 
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 776.54it/s]
+Downloading artifacts: 100%|##########| 7/7 [00:00<00:00, 698.58it/s]
+2026-12-16 11:04:06,534 INFO svm_rbf: CV ROC-AUC 0.9060 +/- 0.0426 | test ROC-AUC 0.9091
+Successfully registered model 'heart-disease-classifier'.
+Created version '1' of model 'heart-disease-classifier'.
+2026-12-16 11:04:08,223 INFO Registered heart-disease-classifier v1 (alias: champion)
+2026-12-16 11:04:08,242 INFO Saved final model to C:\Users\U472517\OneDrive - Lufthansa Group\Documents\WILP\SEM3\MLOPS\assign1\models\heart_model.joblib
+              model  cv_accuracy_mean  cv_precision_mean  cv_recall_mean  cv_f1_mean  cv_roc_auc_mean  test_roc_auc  test_f1
+            svm_rbf            0.8514             0.8904          0.7743      0.8273           0.9060        0.9091   0.7778
+logistic_regression            0.8305             0.8422          0.7834      0.8092           0.9026        0.9167   0.8000
+      random_forest            0.8389             0.8684          0.7743      0.8165           0.9010        0.9080   0.8364
+            xgboost            0.8347             0.8452          0.7830      0.8124           0.8960        0.9221   0.8421

@@ -1,0 +1,50 @@
+﻿> flake8 heartrisk api tests scripts
+  (no issues)  EXIT=0
+> pytest -v
+============================= test session starts =============================
+platform win32 -- Python 3.11.14, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\U472517\AppData\Local\miniconda3\envs\assignment\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\U472517\OneDrive - Lufthansa Group\Documents\WILP\SEM3\MLOPS\assign1
+configfile: setup.cfg
+testpaths: tests
+plugins: anyio-4.13.0, cov-7.1.0
+collecting ... collected 36 items
+
+tests/test_api.py::test_health PASSED                                    [  2%]
+tests/test_api.py::test_ready_and_model_info PASSED                      [  5%]
+tests/test_api.py::test_predict_returns_prediction_and_confidence PASSED [  8%]
+tests/test_api.py::test_predict_accepts_null_optional_fields PASSED      [ 11%]
+tests/test_api.py::test_predict_rejects_invalid_input[age--5] PASSED     [ 13%]
+tests/test_api.py::test_predict_rejects_invalid_input[cp-9] PASSED       [ 16%]
+tests/test_api.py::test_predict_rejects_invalid_input[chol-high] PASSED  [ 19%]
+tests/test_api.py::test_predict_rejects_missing_and_unknown_fields PASSED [ 22%]
+tests/test_api.py::test_batch_predict PASSED                             [ 25%]
+tests/test_api.py::test_metrics_exposed_after_prediction PASSED          [ 27%]
+tests/test_api.py::test_predict_returns_503_without_model PASSED         [ 30%]
+tests/test_data.py::test_load_raw_parses_question_marks_as_missing PASSED [ 33%]
+tests/test_data.py::test_clean_creates_binary_target_and_drops_num PASSED [ 36%]
+tests/test_data.py::test_clean_removes_duplicates PASSED                 [ 38%]
+tests/test_data.py::test_clean_flags_impossible_values_as_missing PASSED [ 41%]
+tests/test_data.py::test_clean_keeps_missing_for_pipeline_imputation PASSED [ 44%]
+tests/test_data.py::test_validate_schema_raises_on_missing_column PASSED [ 47%]
+tests/test_data.py::test_missing_report PASSED                           [ 50%]
+tests/test_features.py::test_clinical_features_values PASSED             [ 52%]
+tests/test_features.py::test_clinical_adder_does_not_mutate_input PASSED [ 55%]
+tests/test_features.py::test_preprocessor_output_is_finite_and_imputes PASSED [ 58%]
+tests/test_features.py::test_numeric_features_are_standardised PASSED    [ 61%]
+tests/test_features.py::test_unknown_category_is_ignored PASSED          [ 63%]
+tests/test_features.py::test_feature_names_include_engineered PASSED     [ 66%]
+tests/test_model.py::test_candidates_cover_at_least_two_models PASSED    [ 69%]
+tests/test_model.py::test_each_candidate_trains_and_outputs_probabilities[logistic_regression] PASSED [ 72%]
+tests/test_model.py::test_each_candidate_trains_and_outputs_probabilities[random_forest] PASSED [ 75%]
+tests/test_model.py::test_each_candidate_trains_and_outputs_probabilities[xgboost] PASSED [ 77%]
+tests/test_model.py::test_each_candidate_trains_and_outputs_probabilities[svm_rbf] PASSED [ 80%]
+tests/test_model.py::test_search_runs_with_small_budget PASSED           [ 83%]
+tests/test_model.py::test_compute_metrics_perfect_and_ranges PASSED      [ 86%]
+tests/test_model.py::test_model_roundtrip_and_prediction_contract PASSED [ 88%]
+tests/test_model.py::test_prediction_handles_missing_optional_fields PASSED [ 91%]
+tests/test_model.py::test_risk_band[0.1-low] PASSED                      [ 94%]
+tests/test_model.py::test_risk_band[0.45-moderate] PASSED                [ 97%]
+tests/test_model.py::test_risk_band[0.9-high] PASSED                     [100%]
+
+============================= 36 passed in 17.90s =============================

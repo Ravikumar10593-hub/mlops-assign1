@@ -175,4 +175,6 @@ python scripts/build_report.py     # -> report/MLOps_A01_Report_2025aa05746.docx
 python scripts/make_video.py       # -> report/pipeline_walkthrough_2025aa05746.mp4 (~28 s captioned walkthrough)
 ```
 
-**Repository:** `https://github.com/<your-username>/heart-disease-mlops` (update after pushing)
+**Repository:** <https://github.com/Ravikumar10593-hub/mlops-assign1>
+
+**Demo video:** <https://drive.google.com/file/d/12C0pDzsD4BWbe46VK8V5WBh6nMRuuHpe/view?usp=sharing>
